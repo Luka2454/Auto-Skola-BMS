@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto škola Pančevo | BMS, sve kategorije na jednom mestu</title>
+<meta name="description" content="Auto škola BMS u Pančevu: obuka za A1, A2, A, B, C, CE i D kategoriju u Svetog Save 8, kod autobuske stanice. Pozovite 064 264 0433 i saznajte cenu.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.example.rs/">
+<meta name="theme-color" content="#d0202a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23e3262e%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-style%3D%22italic%22%20font-size%3D%2226%22%20fill%3D%22%23fff%22%3EBMS%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAGF0lEQVR4AeyXW5LTQAxFU6wBvmBfbBH2xR+LgHg8maftuNNqtaR7qHGSabfV0rknVcOXX1+//+OCQRUHvlz4B4FCBBC6UJiMcrkgNBaUIoDQpeJkGISWcUBjUITWyFlmSoSWiVpjUITWyFlmSoSWiVpjUITWyFlmSoS+XC4yaQsMitACISuNiNBKaQvMitACISuNiNBKaQvMitACISuNeEdoJRTMWoEAQldIkRleCCD0Cwo+VCCA0BVSZIYXAgj9goIPFQggdIUULWYoUgOhiwTJGCsBhF458FqEAEIXCZIxVgIIvXLgtQgBhC4SJGOsBBB65XD0yr1EBBA6UVi0ep8AQt9nxI5EBBA6UVi0ep8AQt9nxI5EBBA6UVi0ep9An9D367MDAq4EENoVN4eNJoDQowlT35UAQrvi5rDRBBB6NGHquxJAaFfceQ/L0jlCZ0mKPk8RQOhTmNiUhQBCZ0mKPk8RQOhTmNiUhQBCZ0mKPk8RQOhTmI42cS8SAYSOlAa9dBNA6G6EFIhEAKEjpUEv3QQQuhthf4Gff/9ceq7+DupUQOg6WTLJlcBQoa/1+YGAKwGEdsXNYaMJIPRowtR3JYDQrrg5bDQBhB5NmPquBBDaFXfZw8IMhtBhoqARCwIIbUGRGmEIIHSYKGjEggBCW1CkRhgCCB0mChqxIIDQFhSPanDPlQBCu+LmsNEEEHo0Yeq7EkBoV9wcNpoAQo8mTH1XAgjtipvDRhOYKfTo2agvSAChBUOvPDJCV05XcDaEFgy98sgIXTldwdkQWjB0/5H9TkRoP9ac5EAAoR0gc4QfAYT2Y81JDgQQ2gEyR/gRQGg/1pzkQAChHSAfHcE9WwIIbcuTapMJIPTkADjelgBC2/Kk2mQCCD05AI63JYDQtjypNplAYKEnk+H4lAQQOmVsNL1HAKH3yLCekgBCp4yNpvcIIPQeGdZTEkDolLEVa9pwHIQ2hEmp+QQQen4GdGBIAKENYVJqPgGEnp8BHRgSQGhDmJSaTwCh52dw1AH3GgkgdCMwtscmgNCx86G7RgII3QiM7bEJIHTsfOiukQBCNwJje2wCeYV25Prz75/L28vxaI5qJIDQV2BvZd36fN3CTxICkkJ/lDZJVrR5goCk0Ce4sCUpAYROGhxtbxNA6G0uh6vLnyyHG7hpSqClGEK30Bqwly+HLVSEtuXpXu33tx/uZ0Y+UFJoJIisZF9vkkL3IVuf5k+FlUO0V4TuSKRX6t7nO1ov+yhCT4rWRuZJzQc+FqE7w1nEXK6WMq3792rzf4HPZGSFtpZhkXS5PiN+XVnuL9frCp+sCcgKbQ3yVm8Rdu+67bF4t/5CWvQUoYa00EgRQUHbHqSFtkXpV40v4j7rskLvj/z+DnK855H9N3mhswXIF/A4MYS+8skiSZY+r0in/SD0M/roskTv7xnj9DeEfhNBVGmi9vUGXZiPCP0himjyROvnA64Iv77rAaHf4Vh/iSJRlD5WKjleEXonp5kyLWcv105rLB8QQOgDOItUy3WwxfTWctZymRYVK4bQJwJfJLtdJ7Y3bxlZu7mZ5A8gdGOAN/lu742PP22/PXt7f1rkxYQAQndivEnZ8t555PnHBXcitGDolUdG6MrpCs6G0IKhVx4ZoSunKzgbQguGXnlkVaErZyo9G0JLx19veISul6n0RAgtHX+94RG6XqbSEyG0dPz1hv8sdL0ZmUiIAEILha0wKkIrpCw0I0ILha0wKkIrpCw0I0ILhf1x1Iq/I3TFVIVnQmjh8CuOjtAVUxWeCaGFw684OkJXTFV4JoTeDJ/FrAQQOmty9L1JAKE3sbCYlQBCZ02OvjcJIPQmFhazEkDorMnR9yaBZqE3q7AIgSAEEDpIELRhQwChbThSJQgBhA4SBG3YEEBoG45UCUIAoYMEEbCNlC0hdMrYaHqPAELvkWE9JQGEThkbTe8RQOg9MqynJIDQKWOj6T0CCL1H5mide2EJIHTYaGjsEQII/Qg1nglLAKHDRkNjjxBA6Eeo8UxYAggdNhoae4SAtdCP9MAzEDAjgNBmKCkUgQBCR0iBHswIILQZSgpFIPAfAAD//5gBDmQAAAAGSURBVAMAkg7n8Ac3+HwAAAAASUVORK5CYII=">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:site_name" content="Auto škola BMS">
+<meta property="og:title" content="Auto škola Pančevo | BMS, sve kategorije na jednom mestu">
+<meta property="og:description" content="Auto škola BMS u Pančevu: obuka za A1, A2, A, B, C, CE i D kategoriju u Svetog Save 8, kod autobuske stanice. Pozovite 064 264 0433 i saznajte cenu.">
+<meta property="og:url" content="https://www.example.rs/">
+<meta property="og:image" content="https://www.example.rs/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vozilo auto škole BMS sa tablom za obuku vozača u Pančevu">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.example.rs/og-image.jpg">
+<meta name="twitter:title" content="Auto škola Pančevo | BMS, sve kategorije na jednom mestu">
+<meta name="twitter:description" content="Auto škola BMS u Pančevu: obuka za A1, A2, A, B, C, CE i D kategoriju u Svetog Save 8, kod autobuske stanice. Pozovite 064 264 0433 i saznajte cenu.">
+
+<link rel="preload" as="image" href="images/hero.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&amp;family=Figtree:wght@400;600&amp;display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&amp;family=Figtree:wght@400;600&amp;display=swap"></noscript>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "DrivingSchool",
+      "LocalBusiness"
+    ],
+    "@id": "https://www.example.rs/#autoskola",
+    "name": "Auto škola BMS",
+    "description": "Auto škola u Pančevu. Sve kategorije na jednom mestu: obuka vozača za A1, A2, A, B, C, CE i D kategoriju, Svetog Save 8.",
+    "url": "https://www.example.rs/",
+    "telephone": "+381 64 264 0433",
+    "email": "flojdbms@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Svetog Save 8",
+      "addressLocality": "Pančevo",
+      "postalCode": "26000",
+      "addressCountry": "RS"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 44.8717535,
+      "longitude": 20.6473231
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Auto+%C5%A1kola+BMS+Svetog+Save+8+Pan%C4%8Devo",
+    "areaServed": {
+      "@type": "City",
+      "name": "Pančevo"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Obuka vozača",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Obuka za A1 kategoriju (laki motocikl)"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Obuka za A2 kategoriju (motocikl srednje snage)"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Obuka za A kategoriju (motocikl)"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Obuka za B kategoriju (automobil)"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Obuka za C kategoriju (kamion)"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Obuka za CE kategoriju (kamion sa prikolicom)"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Obuka za D kategoriju (autobus)"
+          }
+        }
+      ]
+    },
+    "sameAs": [
+      "https://www.facebook.com/people/Auto-skola-BMS/100054863393609/"
+    ],
+    "image": "https://www.example.rs/og-image.jpg"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Koliko košta obuka?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cena zavisi od kategorije. Pozovite nas ili pošaljite poruku na Viber i reći ćemo vam tačan iznos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Mogu li kasnije da dodam novu kategoriju?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Možete. Kad položite B, kod nas nastavljate na A, C, CE ili D."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kojim redom ide obuka?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Prvo slušate teoriju i polažete teorijski ispit. Zatim polažete prvu pomoć, pa idu časovi vožnje i praktični ispit."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Sa koliko godina mogu da polažem?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A1 sa 16 godina. B sa 17, uz pratnju do 18. rođendana. A2 sa 18, C i CE sa 21, a A i D sa 24 godine."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Šta ako ne položim iz prvog puta?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Prijavljujemo vas za novi termin. Pre toga možete da uzmete dodatne časove za ono što nije išlo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kada mogu da dođem u školu?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Radnim danima od 9 do 19h, subotom od 9 do 13h. Nedeljom ne radimo."
+        }
+      }
+    ]
+  }
+]
+</script>
+<style>
+@font-face{font-family:'Familjen Fallback';src:local('Arial');size-adjust:96%;ascent-override:95%;descent-override:25%;line-gap-override:0%}
+@font-face{font-family:'Figtree Fallback';src:local('Arial');size-adjust:100%;ascent-override:95%;descent-override:25%;line-gap-override:0%}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f7f7f7;color:#18181b;font-family:'Figtree','Figtree Fallback',sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+img{max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid #d0202a;outline-offset:3px;border-radius:4px}
+main>section:not([data-screen-label="01 Hero"]),#upis>section,body>footer{content-visibility:auto;contain-intrinsic-size:auto 800px}
+.only-m{display:none!important}
+.mmenu{opacity:0;transform:translateY(-8px);visibility:hidden;pointer-events:none;transition:opacity .2s ease,transform .2s ease,visibility 0s linear .2s}
+.mmenu.open{opacity:1;transform:none;visibility:visible;pointer-events:auto;transition:opacity .28s cubic-bezier(.22,.61,.36,1),transform .32s cubic-bezier(.22,.61,.36,1),visibility 0s}
+.mmenu a{opacity:0;transform:translateY(-6px);transition:opacity .15s ease,transform .15s ease}
+.mmenu.open a{opacity:1;transform:none;transition:opacity .3s cubic-bezier(.22,.61,.36,1),transform .34s cubic-bezier(.22,.61,.36,1)}
+.mmenu.open a:nth-child(1){transition-delay:60ms}.mmenu.open a:nth-child(2){transition-delay:105ms}.mmenu.open a:nth-child(3){transition-delay:150ms}.mmenu.open a:nth-child(4){transition-delay:195ms}
+.dot{display:block;height:8px;width:8px;border-radius:4px;transition:width .25s ease,background .25s ease}
+.dot.on{width:24px}
+.dk{background:#45454b}.dk.on{background:#f0787d}
+.dl{background:#d5d5d9}.dl.on{background:#d0202a}
+.car,.car-circle,.car-arrow{transition:transform .25s ease,border-color .25s ease,background .25s ease}
+.car-img{transition:transform .5s ease}
+.car:focus-visible{transform:scale(1.02);border-color:#d0202a!important}
+.faq-q{color:#18181b}
+.faq.open .faq-q{color:#d0202a}
+.faq-icon{background:#fff}
+.faq-icon svg{stroke:#d0202a;transform:rotate(0)}
+.faq.open .faq-icon{background:#d0202a}
+.faq.open .faq-icon svg{stroke:#fff;transform:rotate(45deg)}
+.faq-a{grid-template-rows:0fr}
+.faq.open .faq-a{grid-template-rows:1fr}
+.faq-a p{opacity:0;transform:translateY(-6px)}
+.faq.open .faq-a p{opacity:1;transform:none}
+@media (min-width:769px){.mmenu{display:none!important}}
+.kat-more{display:grid;transition:grid-template-rows .45s cubic-bezier(.22,.61,.36,1)}
+.kat-more>div{overflow:hidden;min-height:0}
+.kat-btn{display:none}
+.kat-btn svg{transition:transform .35s cubic-bezier(.22,.61,.36,1)}
+.kat-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.cars{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;margin:-6px;padding:6px;scroll-padding:0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cars::-webkit-scrollbar{display:none}
+.car-card{flex:0 0 calc((100% - 40px) / 3);scroll-snap-align:start}
+.car-nav{width:48px;height:48px;border-radius:50%;border:1px solid #18181b;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:opacity .2s ease,background .2s ease}
+.car-nav:disabled{opacity:.35;cursor:default}
+@media (prefers-reduced-motion:reduce){.cars{scroll-behavior:auto}.kat-more,.kat-more>div,.kat-btn svg,.car,.car-img,.car-circle,.car-arrow,.dot,.mmenu,.mmenu a,.faq-a,.faq-a p,.faq-icon,.faq-icon svg{transition:none!important}}
+@media (max-width:768px){
+.hide-m{display:none!important}
+.only-m{display:flex!important}
+.why,.revs{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px;scroll-padding:0 24px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.why::-webkit-scrollbar,.revs::-webkit-scrollbar{display:none}
+.why{gap:12px}
+.why-i{flex:0 0 82%;scroll-snap-align:start;display:flex!important;flex-direction:column;gap:20px!important;padding:28px 24px!important;border:1px solid #35353a!important;border-radius:8px}
+.revs{gap:16px!important}
+.revs>blockquote{flex:0 0 86%;scroll-snap-align:start;margin-top:0!important}
+.upis-sec{padding:64px 0!important}
+.upis-img{object-position:38% 70%!important}
+.upis-ov{background:rgba(247,247,247,.9)!important}
+.upis-left{gap:32px!important;flex-basis:100%!important}
+.upis-h2{font-size:38px!important;max-width:none!important}
+.upis-nums{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 24px!important;border-top:2px solid #18181b;border-bottom:1px solid #e4e4e7}
+.upis-nums>div{padding:20px 0}
+.upis-nums>div+div{border-left:1px solid #e4e4e7;padding-left:24px}
+.upis-num{font-size:64px!important}
+.upis-nums>div>div:last-child{font-size:16px!important;line-height:1.35;text-wrap:balance}
+.upis-ul{padding:4px 20px!important;flex-basis:100%!important}
+.upis-ul li{gap:16px!important;padding:18px 0!important}
+.upis-ul li>div:first-child{width:44px!important;height:44px!important}
+.upis-ul li>div:first-child svg{width:22px;height:22px}
+.upis-ul h3{font-size:17px!important}
+.tim-img{order:2}
+.kat-more{grid-template-rows:0fr}
+.kat-more>div{opacity:0;transform:translateY(-8px);transition:opacity .2s ease,transform .2s ease}
+.kat-more.open{grid-template-rows:1fr}
+.kat-more.open>div{opacity:1;transform:none;transition:opacity .35s ease .1s,transform .4s cubic-bezier(.22,.61,.36,1) .1s}
+.kat-btn{display:flex!important}
+.car-card{flex-basis:82%!important}
+.cars{margin:-6px -24px!important;padding:6px 24px!important;scroll-padding:0 24px!important}
+.kon{display:flex!important;flex-direction:column;background:#f7f7f7;border-top:1px solid #e4e4e7}
+.kon-wrap{padding:56px 24px!important}
+.kon-card{display:flex!important;flex-direction:column;gap:24px!important;padding:32px 24px!important}
+.kon-img,.kon-fill,.kon-map{display:none!important}
+}
+@media (hover:hover) and (pointer:fine) and (min-width:769px){
+a:hover{color:#d0202a}
+.car:hover{transform:scale(1.02);border-color:#d0202a!important}
+.car:hover .car-img{transform:scale(1.05)}
+.car:hover .car-circle{background:#d0202a!important}
+.car:hover .car-arrow{stroke:#fff;transform:translateX(2px)}
+.faq-q:hover{color:#d0202a}
+.hv1:hover{color:#d0202a!important}
+.hv2:hover{background:#b01a23!important;color:#fff!important}
+.hv3:hover{background:#f8e8e9!important;color:#18181b!important}
+.hv4:hover{background:#f5dcdd!important;color:#18181b!important}
+.hv5:hover{background:#27272b!important;color:#fff!important}
+.hv6:hover{background:#e03a43!important;color:#fff!important}
+.hv7:hover{color:#fff!important}
+.hv8:hover{background:#d0202a!important}
+.car-nav:not(:disabled):hover{background:#f8e8e9}
+}
+</style>
+</head>
+<body>
+<header style="position:sticky;top:0;z-index:20;background:#f7f7f7;border-bottom:1px solid #e4e4e7">
+  <div style="max-width:1100px;margin:0 auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+    <a href="#top" aria-label="Auto škola BMS, početak" style="display:flex;flex-shrink:0"><span aria-hidden="true" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:124px;height:48px;background:#e3262e;border-radius:6px;overflow:hidden;color:#fff;flex-shrink:0"><span style="font:700 9px/1 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:.16em;padding-left:.16em">AUTO ŠKOLA</span><span style="position:relative;display:flex;align-items:center;justify-content:center;width:100%"><span style="position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1px;background:#fff"></span><span style="position:relative;display:block;padding:0 7px;background:#e3262e;transform:skewX(-12deg)"><span style="display:block;font:700 26px/1 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.01em">BMS</span><span style="position:absolute;left:0;right:0;top:50%;height:2px;background:#e3262e"></span></span></span></span></a>
+    <div class="hide-m" style="display:contents">
+      <nav aria-label="Glavni meni" style="display:flex;gap:32px;font-size:15px;color:#56565d">
+        <a class="hv1" href="#kategorije">Kategorije</a>
+        <a class="hv1" href="#upis">Upis</a>
+        <a class="hv1" href="#kontakt">Lokacija</a>
+        <a class="hv1" href="#pitanja">Pitanja</a>
+      </nav>
+    </div>
+    <div class="hide-m" style="display:contents">
+      <a href="tel:+381642640433" style="font-weight:600;font-size:16px;color:#d0202a;white-space:nowrap;flex-shrink:0">064 264 0433</a>
+    </div>
+    <div class="only-m" style="align-items:center;flex-shrink:0">
+      <button type="button" id="burger" aria-label="Otvori meni" aria-expanded="false" aria-controls="mmenu" style="all:unset;box-sizing:border-box;width:44px;height:44px;border-radius:8px;border:1px solid #18181b;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#18181b" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path id="burgerPath" d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+    </div>
+  </div>
+  <nav id="mmenu" class="mmenu" aria-label="Meni" style="position:absolute;left:0;right:0;top:100%;background:#f7f7f7;border-bottom:1px solid #18181b;padding:8px 24px 24px;display:flex;flex-direction:column">
+      <a href="#kategorije" style="padding:16px 0;border-bottom:1px solid #e4e4e7;font:700 22px/1.2 'Familjen Grotesk','Familjen Fallback',sans-serif;color:#18181b">Kategorije</a>
+      <a href="#upis" style="padding:16px 0;border-bottom:1px solid #e4e4e7;font:700 22px/1.2 'Familjen Grotesk','Familjen Fallback',sans-serif;color:#18181b">Upis</a>
+      <a href="#kontakt" style="padding:16px 0;border-bottom:1px solid #e4e4e7;font:700 22px/1.2 'Familjen Grotesk','Familjen Fallback',sans-serif;color:#18181b">Lokacija</a>
+      <a href="#pitanja" style="padding:16px 0;border-bottom:1px solid #e4e4e7;font:700 22px/1.2 'Familjen Grotesk','Familjen Fallback',sans-serif;color:#18181b">Pitanja</a>
+    </nav>
+</header>
+
+<main id="top">
+
+  <section data-screen-label="01 Hero" style="padding:clamp(40px,6vw,72px) 0 clamp(64px,9vw,112px)">
+    <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:clamp(40px,5vw,56px);align-items:center">
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <div style="font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#d0202a">Auto škola BMS · Pančevo</div>
+        <h1 style="margin:0;font:700 clamp(40px,5.6vw,64px)/0.98 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.03em;text-wrap:balance">Sve&nbsp;kategorije na&nbsp;jednom&nbsp;mestu u&nbsp;Pančevu.</h1>
+        <p style="margin:0;font-size:17px;line-height:1.5;color:#46464d;max-width:44ch;text-wrap:pretty">Od motora i automobila do kamiona i autobusa. Kancelarija je u Svetog Save 8, kod autobuske stanice, a cenu vam kažemo telefonom ili na Viberu.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:8px">
+          <a class="hv2" href="tel:+381642640433" style="background:#d0202a;color:#fff;border-radius:8px;padding:16px 22px;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:10px">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+            Pozovi 064 264 0433
+          </a>
+          <div class="hide-m" style="display:contents">
+          <a class="hv3" href="viber://chat?number=%2B381642640433" style="border:1px solid #18181b;border-radius:8px;padding:16px 20px;font-weight:600;display:flex;align-items:center;gap:10px">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d0202a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"></path></svg>
+            Viber
+          </a>
+          </div>
+        </div>
+      </div>
+      <div style="position:relative;height:clamp(300px,46vw,540px)">
+        <div style="position:absolute;right:0;bottom:0;width:60%;height:70%;background:#d0202a;border-radius:8px"></div>
+        <img src="images/hero.webp" width="968" height="766" fetchpriority="high" decoding="async" alt="Crveni BMW Serije 1 auto škole BMS sa tablom za obuku vozača u Pančevu" style="position:absolute;left:0;top:0;right:28px;bottom:24px;width:calc(100% - 28px);height:calc(100% - 24px);object-fit:cover;object-position:center 60%;border-radius:8px;border:1px solid rgba(24,24,27,.35);box-sizing:border-box;display:block">
+      </div>
+    </div>
+  </section>
+
+  <section id="kategorije" data-screen-label="02 Kategorije" style="padding:clamp(64px,9vw,112px) 0;background:#ffffff;border-top:1px solid #e4e4e7">
+    <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;gap:40px">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px">
+        <div style="display:flex;flex-direction:column;gap:16px"><div style="display:flex;align-items:center;gap:16px"><span style="font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#d0202a;white-space:nowrap;flex-shrink:0">Kategorije</span></div><h2 style="margin:0;font:700 clamp(34px,4.4vw,52px)/1.02 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.025em;max-width:16ch;text-wrap:balance">Za koju kategoriju polažete?</h2></div>
+        <p style="margin:0;font-size:17px;line-height:1.5;color:#46464d;max-width:38ch;text-wrap:pretty">Obučavamo za A1, A2, A, B, C, CE i D. Kliknite na svoju i javite nam se za cenu i prvi slobodan termin.</p>
+      </div>
+      <div style="border-top:2px solid #18181b">
+        <a class="hv3" href="#kontakt" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;padding:20px 12px;border-bottom:1px solid #e4e4e7;color:#18181b">
+          <div style="width:88px;font:700 40px/1 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.02em">A</div>
+          <h3 style="margin:0;flex:1 1 220px;font-size:18px;font-weight:600">Motocikl</h3>
+          <div style="flex:1 1 220px;font-size:16px;color:#56565d">A1 od 16, A2 od 18, A od 24 godine</div>
+          <div style="font-size:15px;font-weight:600;color:#d0202a;white-space:nowrap">Pitajte za cenu →</div>
+        </a>
+        <a class="hv4" href="#kontakt" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;padding:20px 12px;border-bottom:1px solid #e4e4e7;background:#fbeeee;color:#18181b">
+          <div style="width:88px;font:700 40px/1 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.02em;color:#d0202a">B</div>
+          <h3 style="margin:0;flex:1 1 220px;font-size:18px;font-weight:600">Automobil</h3>
+          <div style="flex:1 1 220px;font-size:16px;color:#56565d">od 17 godina, uz pratnju do 18.</div>
+          <div style="font-size:15px;font-weight:600;color:#d0202a;white-space:nowrap">Pitajte za cenu →</div>
+        </a>
+        <a class="hv3" href="#kontakt" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;padding:20px 12px;border-bottom:1px solid #e4e4e7;color:#18181b">
+          <div style="width:88px;font:700 40px/1 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.02em">C</div>
+          <h3 style="margin:0;flex:1 1 220px;font-size:18px;font-weight:600">Kamion i kamion sa prikolicom</h3>
+          <div style="flex:1 1 220px;font-size:16px;color:#56565d">C i CE od 21 godine</div>
+          <div style="font-size:15px;font-weight:600;color:#d0202a;white-space:nowrap">Pitajte za cenu →</div>
+        </a>
+        <div class="kat-more" id="kat-ostale">
+          <div>
+        <a class="hv3" href="#kontakt" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;padding:20px 12px;border-bottom:1px solid #e4e4e7;color:#18181b">
+          <div style="width:88px;font:700 40px/1 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.02em">D</div>
+          <h3 style="margin:0;flex:1 1 220px;font-size:18px;font-weight:600">Autobus</h3>
+          <div style="flex:1 1 220px;font-size:16px;color:#56565d">od 24 godine</div>
+          <div style="font-size:15px;font-weight:600;color:#d0202a;white-space:nowrap">Pitajte za cenu →</div>
+        </a>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="kat-btn" id="katBtn" aria-expanded="false" aria-controls="kat-ostale" style="all:unset;box-sizing:border-box;margin-top:-16px;align-items:center;justify-content:center;gap:10px;padding:16px 20px;border:1px solid #18181b;border-radius:8px;font-weight:600;font-size:16px;color:#18181b;cursor:pointer">
+        <span>Prikaži ostale kategorije (D)</span>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d0202a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
+      </button>
+    </div>
+  </section>
+
+  <section data-screen-label="03 Razlozi" style="padding:clamp(64px,9vw,112px) 0;background:#18181b;color:#f7f7f7">
+    <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;gap:48px">
+      <div style="display:flex;flex-direction:column;gap:16px"><div style="display:flex;align-items:center;gap:16px"><span style="font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#f0787d;white-space:nowrap;flex-shrink:0">Zašto mi</span></div><h2 style="margin:0;font:700 clamp(34px,4.4vw,52px)/1.02 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.025em;max-width:20ch;text-wrap:balance">Šta dobijate kad se upišete kod nas</h2></div>
+      <div class="why" id="why" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));column-gap:64px">
+        <div class="why-i" style="display:grid;grid-template-columns:56px minmax(0,1fr);gap:20px;padding:32px 0;border-top:1px solid #35353a">
+          <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f0787d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"></path><path d="M3 13l9 5 9-5"></path></svg>
+          <div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font:700 26px/1.15 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:balance">Sve kategorije na jednom mestu</h3><p style="margin:0;font-size:17px;line-height:1.55;color:#c6c6cc;max-width:44ch;text-wrap:pretty">Od motora do autobusa. Kad položite B, za A ili C se vraćate kod nas.</p></div>
+        </div>
+        <div class="why-i" style="display:grid;grid-template-columns:56px minmax(0,1fr);gap:20px;padding:32px 0;border-top:1px solid #35353a">
+          <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f0787d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.6 5.9 20.8 7.1 14l-5-4.8 6.9-.9z"></path></svg>
+          <div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font:700 26px/1.15 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:balance">Ocena 4,6 na Googlu</h3><p style="margin:0;font-size:17px;line-height:1.55;color:#c6c6cc;max-width:44ch;text-wrap:pretty">Ostavilo ju je 55 polaznika. Najčešće hvale strpljive instruktore i brza polaganja.</p></div>
+        </div>
+        <div class="why-i" style="display:grid;grid-template-columns:56px minmax(0,1fr);gap:20px;padding:32px 0;border-top:1px solid #35353a">
+          <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f0787d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16v-3l2.2-5.2A2 2 0 0 1 7 6.5h10a2 2 0 0 1 1.8 1.3L21 13v3z"></path><path d="M3 16v2.5M21 16v2.5M3 13h18"></path><circle cx="7.5" cy="15" r="1"></circle><circle cx="16.5" cy="15" r="1"></circle></svg>
+          <div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font:700 26px/1.15 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:balance">Vozila za svaku kategoriju</h3><p style="margin:0;font-size:17px;line-height:1.55;color:#c6c6cc;max-width:44ch;text-wrap:pretty">Automobili za B, kamion i autobus za C i D. Na ispitu vozite vozilo koje već poznajete sa časova.</p></div>
+        </div>
+        <div class="why-i" style="display:grid;grid-template-columns:56px minmax(0,1fr);gap:20px;padding:32px 0;border-top:1px solid #35353a">
+          <svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f0787d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+          <div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:0;font:700 26px/1.15 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:balance">Radimo do 19h, i subotom</h3><p style="margin:0;font-size:17px;line-height:1.55;color:#c6c6cc;max-width:44ch;text-wrap:pretty">Radnim danima od 9 do 19h. Subotom od 9 do 13h.</p></div>
+        </div>
+      </div>
+      <div class="only-m dots" id="whyDots" style="gap:8px;margin-top:-28px"><span class="dot dk on"></span><span class="dot dk"></span><span class="dot dk"></span><span class="dot dk"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="04 Naša škola" style="padding:clamp(64px,9vw,112px) 0">
+    <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;gap:48px 64px">
+      <img src="images/skola.webp" width="733" height="1201" loading="lazy" decoding="async" alt="Ulaz u auto školu BMS u Svetog Save 8 u Pančevu sa crvenom tablom" class="tim-img" style="flex:1.3 1 440px;min-width:0;width:100%;aspect-ratio:1 / 1;max-height:560px;object-fit:cover;object-position:center 20%;border-radius:8px;border:1px solid rgba(24,24,27,.35);display:block">
+      <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:20px">
+        <div style="display:flex;flex-direction:column;gap:16px"><div style="display:flex;align-items:center;gap:16px"><span style="font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#d0202a;white-space:nowrap;flex-shrink:0">Naša škola</span></div><h2 style="margin:0;font:700 clamp(34px,4.4vw,52px)/1.02 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.025em;max-width:14ch;text-wrap:balance">Ekipa koju polaznici hvale</h2></div>
+        <p style="margin:0;font-size:17px;line-height:1.55;color:#46464d;max-width:40ch;text-wrap:pretty">Predavanja drži Zoran, a vožnju vode instruktori Vlada i Peđa. Svratite u Svetog Save 8 i upoznajte nas pre upisa.</p>
+        <a href="#kontakt" style="align-self:flex-start;font-size:15px;font-weight:600;color:#d0202a">Zakažite prvi čas →</a>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="05 Vozni park" style="padding:clamp(64px,9vw,112px) 0;background:#f1f1f2">
+    <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;gap:40px">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px">
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div style="display:flex;align-items:center;gap:16px"><span style="font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#d0202a;white-space:nowrap;flex-shrink:0">Naša vozila</span></div>
+          <h2 style="margin:0;font:700 clamp(34px,4.4vw,52px)/1.02 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.025em;text-wrap:balance">Na čemu ćete voziti</h2>
+        </div>
+        <p style="margin:0;font-size:17px;line-height:1.5;color:#46464d;max-width:40ch;text-wrap:pretty">Audi, BMW, Mercedes i Alfa Romeo za B kategoriju. Na ispitu vozite vozilo škole koje već poznajete sa časova.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <div class="cars" id="cars" role="region" aria-label="Vozila auto škole" tabindex="0">
+          <a href="#kontakt" class="car car-card" style="display:flex;flex-direction:column;background:#ffffff;border:1px solid #e4e4e7;border-radius:8px;overflow:hidden;color:#18181b">
+            <div style="aspect-ratio:16 / 10;overflow:hidden;background:#dadade">
+              <img src="images/audi.webp" width="640" height="400" loading="lazy" decoding="async" alt="Audi A3, vozilo auto škole BMS" class="car-img" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 60%">
+            </div>
+            <div style="display:flex;align-items:center;gap:16px;padding:22px 24px 26px;flex:1">
+              <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+                <span style="font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#56565d">B kategorija</span>
+                <h3 style="margin:0;font:700 22px/1.15 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:balance">Audi A3</h3>
+              </div>
+              <span style="flex:1;min-width:12px;height:1px;background:#e4e4e7;align-self:flex-end;margin-bottom:9px"></span>
+              <span class="car-circle" style="width:48px;height:48px;border-radius:50%;flex-shrink:0;background:#f8e8e9;display:flex;align-items:center;justify-content:center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d0202a" class="car-arrow" aria-hidden="true" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+              </span>
+            </div>
+          </a>
+          <a href="#kontakt" class="car car-card" style="display:flex;flex-direction:column;background:#ffffff;border:1px solid #e4e4e7;border-radius:8px;overflow:hidden;color:#18181b">
+            <div style="aspect-ratio:16 / 10;overflow:hidden;background:#dadade">
+              <img src="images/hero.webp" width="640" height="400" loading="lazy" decoding="async" alt="BMW Serije 1, vozilo auto škole BMS" class="car-img" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 65%">
+            </div>
+            <div style="display:flex;align-items:center;gap:16px;padding:22px 24px 26px;flex:1">
+              <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+                <span style="font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#56565d">B kategorija</span>
+                <h3 style="margin:0;font:700 22px/1.15 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:balance">BMW Serije 1</h3>
+              </div>
+              <span style="flex:1;min-width:12px;height:1px;background:#e4e4e7;align-self:flex-end;margin-bottom:9px"></span>
+              <span class="car-circle" style="width:48px;height:48px;border-radius:50%;flex-shrink:0;background:#f8e8e9;display:flex;align-items:center;justify-content:center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d0202a" class="car-arrow" aria-hidden="true" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+              </span>
+            </div>
+          </a>
+          <a href="#kontakt" class="car car-card" style="display:flex;flex-direction:column;background:#ffffff;border:1px solid #e4e4e7;border-radius:8px;overflow:hidden;color:#18181b">
+            <div style="aspect-ratio:16 / 10;overflow:hidden;background:#dadade">
+              <img src="images/mercedes.webp" width="640" height="400" loading="lazy" decoding="async" alt="Mercedes-Benz B klasa, vozilo auto škole BMS" class="car-img" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 55%">
+            </div>
+            <div style="display:flex;align-items:center;gap:16px;padding:22px 24px 26px;flex:1">
+              <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+                <span style="font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#56565d">B kategorija</span>
+                <h3 style="margin:0;font:700 22px/1.15 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:balance">Mercedes-Benz B klasa</h3>
+              </div>
+              <span style="flex:1;min-width:12px;height:1px;background:#e4e4e7;align-self:flex-end;margin-bottom:9px"></span>
+              <span class="car-circle" style="width:48px;height:48px;border-radius:50%;flex-shrink:0;background:#f8e8e9;display:flex;align-items:center;justify-content:center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d0202a" class="car-arrow" aria-hidden="true" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+              </span>
+            </div>
+          </a>
+          <a href="#kontakt" class="car car-card" style="display:flex;flex-direction:column;background:#ffffff;border:1px solid #e4e4e7;border-radius:8px;overflow:hidden;color:#18181b">
+            <div style="aspect-ratio:16 / 10;overflow:hidden;background:#dadade">
+              <img src="images/mito.webp" width="640" height="400" loading="lazy" decoding="async" alt="Alfa Romeo MiTo, vozilo auto škole BMS" class="car-img" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 50%">
+            </div>
+            <div style="display:flex;align-items:center;gap:16px;padding:22px 24px 26px;flex:1">
+              <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+                <span style="font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#56565d">B kategorija</span>
+                <h3 style="margin:0;font:700 22px/1.15 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:balance">Alfa Romeo MiTo</h3>
+              </div>
+              <span style="flex:1;min-width:12px;height:1px;background:#e4e4e7;align-self:flex-end;margin-bottom:9px"></span>
+              <span class="car-circle" style="width:48px;height:48px;border-radius:50%;flex-shrink:0;background:#f8e8e9;display:flex;align-items:center;justify-content:center">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d0202a" class="car-arrow" aria-hidden="true" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:16px">
+          <div class="dots" id="carDots" style="display:flex;gap:8px"></div>
+          <div class="hide-m" style="display:flex;gap:10px">
+            <button type="button" class="car-nav" id="carPrev" aria-label="Prethodno vozilo" disabled><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#18181b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
+            <button type="button" class="car-nav" id="carNext" aria-label="Sledeće vozilo"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#18181b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="06 Recenzije" style="padding:clamp(64px,9vw,112px) 0;background:#ffffff;border-top:1px solid #e4e4e7;border-bottom:1px solid #e4e4e7">
+    <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;gap:56px">
+      <div style="display:flex;flex-direction:column;gap:24px"><div style="display:flex;align-items:center;gap:16px"><h2 style="margin:0;font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#18181b;white-space:nowrap;flex-shrink:0">Recenzije</h2></div>
+      <div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px 40px">
+        <div style="font:700 clamp(96px,14vw,168px)/0.8 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.05em;color:#d0202a">4,6</div>
+        <div style="display:flex;flex-direction:column;gap:10px;padding-bottom:6px">
+          <div style="display:flex;gap:4px">
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#d0202a"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.6 5.9 20.8 7.1 14l-5-4.8 6.9-.9z"></path></svg>
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#d0202a"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.6 5.9 20.8 7.1 14l-5-4.8 6.9-.9z"></path></svg>
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#d0202a"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.6 5.9 20.8 7.1 14l-5-4.8 6.9-.9z"></path></svg>
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#d0202a"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.6 5.9 20.8 7.1 14l-5-4.8 6.9-.9z"></path></svg>
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="#e4b3b5"><path d="M12 2l3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.6 5.9 20.8 7.1 14l-5-4.8 6.9-.9z"></path></svg>
+          </div>
+          <div style="font-size:17px;color:#46464d">55 recenzija na Googlu</div>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Auto+%C5%A1kola+BMS+Svetog+Save+8+Pan%C4%8Devo" target="_blank" rel="noopener" style="font-size:15px;font-weight:600;color:#d0202a">Pročitajte sve recenzije →</a>
+        </div>
+      </div>
+      </div>
+      <div class="revs" id="revs" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px">
+        <blockquote style="margin:0;display:flex;flex-direction:column;gap:18px;border-top:2px solid #18181b;padding-top:24px">
+          <p style="margin:0;font:500 21px/1.4 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:pretty">„Zasigurno najbolja auto škola! Časovi teorijski i praktični u rekordnom roku se odrade kao i ispiti. Sve je veoma profesionalno i brzo.“</p>
+          <footer style="font-size:15px;color:#56565d">Jovana Tornjanski · Google</footer>
+        </blockquote>
+        <blockquote style="margin:0;display:flex;flex-direction:column;gap:18px;border-top:2px solid #18181b;padding-top:24px;margin-top:clamp(0px,4vw,48px)">
+          <p style="margin:0;font:500 21px/1.4 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:pretty">„Najbolja auto škola u gradu, instruktori su posvećeni kandidatima maksimalno. Polaganja su vremenski brza, ne čeka se na njih dugo.“</p>
+          <footer style="font-size:15px;color:#56565d">Andrijana Veličković · Google</footer>
+        </blockquote>
+        <blockquote style="margin:0;display:flex;flex-direction:column;gap:18px;border-top:2px solid #18181b;padding-top:24px;margin-top:clamp(0px,8vw,96px)">
+          <p style="margin:0;font:500 21px/1.4 'Familjen Grotesk','Familjen Fallback',sans-serif;text-wrap:pretty">„Stručnost, strpljenje sa neiskusnim kandidatima, spremni na svaki vid dogovora!“</p>
+          <footer style="font-size:15px;color:#56565d">Žarko Milošev · Google</footer>
+        </blockquote>
+      </div>
+      <div class="only-m dots" id="revDots" style="gap:8px;margin-top:-32px"><span class="dot dl on"></span><span class="dot dl"></span><span class="dot dl"></span></div>
+    </div>
+  </section>
+
+  <div id="upis">
+  <section class="upis-sec" data-screen-label="07 Upis" style="position:relative;overflow:hidden;padding:clamp(64px,9vw,112px) 0;background:#dadade">
+    <img src="images/poligon.webp" width="1726" height="942" loading="lazy" decoding="async" alt="Vozila auto škole BMS na poligonu sa polaznicima u Pančevu" class="upis-img" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%">
+    <div class="upis-ov" style="position:absolute;inset:0;background:linear-gradient(to right,rgba(247,247,247,.97) 0%,rgba(247,247,247,.92) max(26%,calc(50% - 150px)),rgba(247,247,247,0) calc(50% + 20px))"></div>
+    <div style="position:relative;max-width:1100px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:48px">
+      <div class="upis-left" style="flex:1 1 340px;display:flex;flex-direction:column;gap:40px">
+        <div style="display:flex;flex-direction:column;gap:16px"><div style="display:flex;align-items:center;gap:16px"><span style="font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#d0202a;white-space:nowrap;flex-shrink:0">Upis</span></div><h2 class="upis-h2" style="margin:0;font:700 clamp(38px,5vw,60px)/1.02 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.025em;max-width:12ch;text-wrap:balance">Šta vam treba za upis</h2></div>
+        <div class="upis-nums" style="display:flex;flex-wrap:wrap;gap:24px 56px">
+          <div style="display:flex;flex-direction:column;gap:8px"><div class="upis-num" style="font:700 clamp(72px,9vw,104px)/0.85 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.04em;color:#d0202a">17</div><div style="font-size:17px">godina za B kategoriju</div></div>
+          <div style="display:flex;flex-direction:column;gap:8px"><div class="upis-num" style="font:700 clamp(72px,9vw,104px)/0.85 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.04em;color:#d0202a">16</div><div style="font-size:17px">godina za A1 kategoriju</div></div>
+        </div>
+      </div>
+      <ul class="upis-ul" style="flex:0 1 480px;min-width:0;list-style:none;margin:0;padding:12px 28px;background:#ffffff;border:1px solid #e4e4e7;border-radius:8px">
+            <li style="display:flex;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid #e4e4e7">
+              <div style="width:52px;height:52px;border-radius:8px;background:#f8e8e9;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d0202a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><circle cx="9" cy="11" r="2"></circle><path d="M6 16c.5-1.5 1.7-2 3-2s2.5.5 3 2M14 10h4M14 13h4"></path></svg></div>
+              <div style="display:flex;flex-direction:column;gap:4px;min-width:0"><h3 style="margin:0;font-size:18px;font-weight:600">Lična karta</h3><div style="font-size:15px;line-height:1.45;color:#56565d;text-wrap:pretty">Važeća, ili pasoš.</div></div>
+            </li>
+            <li style="display:flex;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid #e4e4e7">
+              <div style="width:52px;height:52px;border-radius:8px;background:#f8e8e9;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d0202a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v6a4 4 0 0 0 8 0V3"></path><path d="M9 13v2a5 5 0 0 0 10 0v-2"></path><circle cx="19" cy="11" r="2"></circle></svg></div>
+              <div style="display:flex;flex-direction:column;gap:4px;min-width:0"><h3 style="margin:0;font-size:18px;font-weight:600">Lekarsko uverenje za vozača</h3><div style="font-size:15px;line-height:1.45;color:#56565d;text-wrap:pretty">Iz ovlašćene zdravstvene ustanove, za kategoriju koju polažete.</div></div>
+            </li>
+            <li style="display:flex;gap:20px;align-items:center;padding:20px 0;">
+              <div style="width:52px;height:52px;border-radius:8px;background:#f8e8e9;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d0202a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"></circle><path d="M3 20a6 6 0 0 1 12 0"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M16 14a5 5 0 0 1 5 5"></path></svg></div>
+              <div style="display:flex;flex-direction:column;gap:4px;min-width:0"><h3 style="margin:0;font-size:18px;font-weight:600">Saglasnost roditelja</h3><div style="font-size:15px;line-height:1.45;color:#56565d;text-wrap:pretty">Samo ako imate manje od 18 godina.</div></div>
+            </li>
+      </ul>
+    </div>
+  </section>
+  </div>
+
+  <section id="pitanja" data-screen-label="08 Pitanja" style="padding:clamp(64px,9vw,112px) 0;background:#f1f1f2">
+    <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;gap:48px">
+      <div style="display:flex;flex-direction:column;gap:16px;flex:1 1 280px">
+        <div style="display:flex;flex-direction:column;gap:16px"><div style="display:flex;align-items:center;gap:16px"><span style="font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#d0202a;white-space:nowrap;flex-shrink:0">Česta pitanja</span></div><h2 style="margin:0;font:700 clamp(34px,4.4vw,52px)/1.02 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.025em;max-width:12ch;text-wrap:balance">Pitanja pre upisa</h2></div>
+        <p style="margin:0;font-size:17px;line-height:1.55;color:#46464d;max-width:32ch;text-wrap:pretty">Ako ovde nema odgovora, pošaljite nam poruku.</p>
+      </div>
+      <div style="flex:2 1 520px;min-width:0;border-top:2px solid #18181b">
+        <div class="faq open" style="border-bottom:1px solid #d5d5d9">
+          <h3 style="margin:0;font:inherit"><button type="button" class="faq-q" id="faq-q0" aria-expanded="true" aria-controls="faq-a0" style="all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 21px/1.3 'Familjen Grotesk','Familjen Fallback',sans-serif;transition:color .25s ease">
+            <span style="text-wrap:balance">Koliko košta obuka?</span>
+            <span class="faq-icon" style="width:36px;height:36px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:background .3s ease"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="transition:transform .35s cubic-bezier(.4,0,.2,1)"><path d="M12 5v14M5 12h14"></path></svg></span>
+          </button></h3>
+          <div class="faq-a" id="faq-a0" role="region" aria-labelledby="faq-q0" style="display:grid;transition:grid-template-rows .4s cubic-bezier(.4,0,.2,1)">
+            <div style="overflow:hidden;min-height:0">
+              <p style="margin:0;padding:0 56px 24px 0;font-size:17px;line-height:1.55;color:#46464d;max-width:60ch;text-wrap:pretty;transition:opacity .35s ease,transform .4s cubic-bezier(.4,0,.2,1)">Cena zavisi od kategorije. Pozovite nas ili pošaljite poruku na Viber i reći ćemo vam tačan iznos.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq" style="border-bottom:1px solid #d5d5d9">
+          <h3 style="margin:0;font:inherit"><button type="button" class="faq-q" id="faq-q1" aria-expanded="false" aria-controls="faq-a1" style="all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 21px/1.3 'Familjen Grotesk','Familjen Fallback',sans-serif;transition:color .25s ease">
+            <span style="text-wrap:balance">Mogu li kasnije da dodam novu kategoriju?</span>
+            <span class="faq-icon" style="width:36px;height:36px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:background .3s ease"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="transition:transform .35s cubic-bezier(.4,0,.2,1)"><path d="M12 5v14M5 12h14"></path></svg></span>
+          </button></h3>
+          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1" style="display:grid;transition:grid-template-rows .4s cubic-bezier(.4,0,.2,1)">
+            <div style="overflow:hidden;min-height:0">
+              <p style="margin:0;padding:0 56px 24px 0;font-size:17px;line-height:1.55;color:#46464d;max-width:60ch;text-wrap:pretty;transition:opacity .35s ease,transform .4s cubic-bezier(.4,0,.2,1)">Možete. Kad položite B, kod nas nastavljate na A, C, CE ili D.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq" style="border-bottom:1px solid #d5d5d9">
+          <h3 style="margin:0;font:inherit"><button type="button" class="faq-q" id="faq-q2" aria-expanded="false" aria-controls="faq-a2" style="all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 21px/1.3 'Familjen Grotesk','Familjen Fallback',sans-serif;transition:color .25s ease">
+            <span style="text-wrap:balance">Kojim redom ide obuka?</span>
+            <span class="faq-icon" style="width:36px;height:36px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:background .3s ease"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="transition:transform .35s cubic-bezier(.4,0,.2,1)"><path d="M12 5v14M5 12h14"></path></svg></span>
+          </button></h3>
+          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2" style="display:grid;transition:grid-template-rows .4s cubic-bezier(.4,0,.2,1)">
+            <div style="overflow:hidden;min-height:0">
+              <p style="margin:0;padding:0 56px 24px 0;font-size:17px;line-height:1.55;color:#46464d;max-width:60ch;text-wrap:pretty;transition:opacity .35s ease,transform .4s cubic-bezier(.4,0,.2,1)">Prvo slušate teoriju i polažete teorijski ispit. Zatim polažete prvu pomoć, pa idu časovi vožnje i praktični ispit.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq hide-m" style="border-bottom:1px solid #d5d5d9">
+          <h3 style="margin:0;font:inherit"><button type="button" class="faq-q" id="faq-q3" aria-expanded="false" aria-controls="faq-a3" style="all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 21px/1.3 'Familjen Grotesk','Familjen Fallback',sans-serif;transition:color .25s ease">
+            <span style="text-wrap:balance">Sa koliko godina mogu da polažem?</span>
+            <span class="faq-icon" style="width:36px;height:36px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:background .3s ease"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="transition:transform .35s cubic-bezier(.4,0,.2,1)"><path d="M12 5v14M5 12h14"></path></svg></span>
+          </button></h3>
+          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3" style="display:grid;transition:grid-template-rows .4s cubic-bezier(.4,0,.2,1)">
+            <div style="overflow:hidden;min-height:0">
+              <p style="margin:0;padding:0 56px 24px 0;font-size:17px;line-height:1.55;color:#46464d;max-width:60ch;text-wrap:pretty;transition:opacity .35s ease,transform .4s cubic-bezier(.4,0,.2,1)">A1 sa 16 godina. B sa 17, uz pratnju do 18. rođendana. A2 sa 18, C i CE sa 21, a A i D sa 24 godine.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq" style="border-bottom:1px solid #d5d5d9">
+          <h3 style="margin:0;font:inherit"><button type="button" class="faq-q" id="faq-q4" aria-expanded="false" aria-controls="faq-a4" style="all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 21px/1.3 'Familjen Grotesk','Familjen Fallback',sans-serif;transition:color .25s ease">
+            <span style="text-wrap:balance">Šta ako ne položim iz prvog puta?</span>
+            <span class="faq-icon" style="width:36px;height:36px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:background .3s ease"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="transition:transform .35s cubic-bezier(.4,0,.2,1)"><path d="M12 5v14M5 12h14"></path></svg></span>
+          </button></h3>
+          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4" style="display:grid;transition:grid-template-rows .4s cubic-bezier(.4,0,.2,1)">
+            <div style="overflow:hidden;min-height:0">
+              <p style="margin:0;padding:0 56px 24px 0;font-size:17px;line-height:1.55;color:#46464d;max-width:60ch;text-wrap:pretty;transition:opacity .35s ease,transform .4s cubic-bezier(.4,0,.2,1)">Prijavljujemo vas za novi termin. Pre toga možete da uzmete dodatne časove za ono što nije išlo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq hide-m" style="border-bottom:1px solid #d5d5d9">
+          <h3 style="margin:0;font:inherit"><button type="button" class="faq-q" id="faq-q5" aria-expanded="false" aria-controls="faq-a5" style="all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:700 21px/1.3 'Familjen Grotesk','Familjen Fallback',sans-serif;transition:color .25s ease">
+            <span style="text-wrap:balance">Kada mogu da dođem u školu?</span>
+            <span class="faq-icon" style="width:36px;height:36px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:background .3s ease"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="transition:transform .35s cubic-bezier(.4,0,.2,1)"><path d="M12 5v14M5 12h14"></path></svg></span>
+          </button></h3>
+          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5" style="display:grid;transition:grid-template-rows .4s cubic-bezier(.4,0,.2,1)">
+            <div style="overflow:hidden;min-height:0">
+              <p style="margin:0;padding:0 56px 24px 0;font-size:17px;line-height:1.55;color:#46464d;max-width:60ch;text-wrap:pretty;transition:opacity .35s ease,transform .4s cubic-bezier(.4,0,.2,1)">Radnim danima od 9 do 19h, subotom od 9 do 13h. Nedeljom ne radimo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="kon" data-screen-label="09 Lokacija i kontakt" style="display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:clamp(220px,24vw,320px) 1fr 1fr">
+    <div id="lokacija" class="kon-map" style="grid-row:1 / 3;grid-column:1;position:relative;background:#dadade;overflow:hidden;border-top:1px solid #18181b"><iframe title="Mapa: lokacija auto škole" src="https://www.google.com/maps?q=Svetog+Save+8,+Pan%C4%8Devo&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.35)"></iframe></div>
+    <div class="kon-fill" style="grid-row:3;grid-column:1;background:#18181b"></div>
+    <div class="kon-wrap" style="grid-row:2 / 4;grid-column:1;position:relative;z-index:1;width:100%;max-width:1100px;margin:0 auto;padding:0 24px">
+      <div class="kon-card" style="background:#d0202a;border-radius:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:center;gap:32px;padding:clamp(32px,5vw,56px);color:#fff">
+        <div style="display:flex;flex-direction:column;gap:24px">
+          <div style="display:flex;align-items:center;gap:16px"><span style="font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#ffffff;white-space:nowrap;flex-shrink:0">Kontakt</span></div><h2 style="margin:0;font:700 clamp(32px,4.2vw,50px)/1.02 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.025em;text-wrap:balance">Zakažite prvi čas vožnje još danas.</h2>
+          <p style="margin:0;font-size:17px;line-height:1.5;color:#f8dedf;max-width:40ch;text-wrap:pretty">Pozovite nas ili pošaljite poruku na Viber sa kategorijom. Javljamo vam cenu i prvi slobodan termin.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;max-width:440px">
+            <a class="hv5" href="tel:+381642640433" style="background:#18181b;color:#fff;border-radius:8px;padding:16px 24px;font-weight:600;white-space:nowrap;text-align:center">Pozovi 064 264 0433</a>
+            <a class="hv6 hide-m" href="viber://chat?number=%2B381642640433" style="border:1px solid #fff;color:#fff;border-radius:8px;padding:16px 24px;font-weight:600;text-align:center">Viber</a>
+            <a class="only-m" href="https://www.google.com/maps/search/?api=1&amp;query=Auto+%C5%A1kola+BMS+Svetog+Save+8+Pan%C4%8Devo" target="_blank" rel="noopener" style="border:1px solid #fff;color:#fff;border-radius:8px;padding:16px 24px;font-weight:600;justify-content:center;align-items:center;gap:10px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Pronađite nas</a>
+          </div>
+        </div>
+        <img class="kon-img" src="images/flota.webp" width="1738" height="1003" loading="lazy" decoding="async" alt="Četiri automobila auto škole BMS parkirana u nizu u Pančevu" style="display:block;width:100%;height:clamp(200px,24vw,280px);object-fit:cover;object-position:center 70%;border-radius:8px">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer style="background:#18181b;color:#c6c6cc">
+  <div style="max-width:1100px;margin:0 auto;padding:clamp(72px,8vw,96px) 24px 0;display:flex;flex-direction:column;gap:48px">
+    <div style="display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:16px;padding-bottom:36px;border-bottom:1px solid #35353a">
+      <a class="hv7" href="#top" style="min-width:0;font:700 clamp(24px,6.5vw,30px)/1.1 'Familjen Grotesk','Familjen Fallback',sans-serif;letter-spacing:-.02em;color:#f7f7f7">Auto&nbsp;škola <span style="color:#f0787d">BMS</span></a>
+      <div style="display:flex;gap:10px;flex-shrink:0">
+        <a class="hv8" href="https://www.facebook.com/people/Auto-skola-BMS/100054863393609/" target="_blank" rel="noopener" aria-label="Facebook" style="width:44px;height:44px;border-radius:50%;background:#27272b;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f7f7f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h2.5l.5-4h-3V7.5a.5.5 0 0 1 .5-.5H16V3z"></path></svg></a>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:40px">
+      <div style="display:flex;flex-direction:column;gap:20px"><div style="display:flex;flex-direction:column;gap:12px"><div style="font:600 13px/1.2 'Figtree','Figtree Fallback',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#f7f7f7">Sajt</div><div style="width:28px;height:3px;background:#d0202a;border-radius:2px"></div></div><div style="display:flex;flex-direction:column;gap:10px"><a class="hv7" href="#kategorije" style="color:#c6c6cc;font-size:16px">Kategorije</a><a class="hv7" href="#upis" style="color:#c6c6cc;font-size:16px">Upis</a><a class="hv7" href="#pitanja" style="color:#c6c6cc;font-size:16px">Pitanja</a><a class="hv7" href="#kontakt" style="color:#c6c6cc;font-size:16px">Lokacija</a></div></div>
+      <div style="display:flex;flex-direction:column;gap:20px"><div style="display:flex;flex-direction:column;gap:12px"><div style="font:600 13px/1.2 'Figtree','Figtree Fallback',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#f7f7f7">Kategorije</div><div style="width:28px;height:3px;background:#d0202a;border-radius:2px"></div></div><div style="display:flex;flex-direction:column;gap:10px"><a class="hv7" href="#kategorije" style="color:#c6c6cc;font-size:16px">A1, A2 i A (motocikl)</a><a class="hv7" href="#kategorije" style="color:#c6c6cc;font-size:16px">B (automobil)</a><a class="hv7" href="#kategorije" style="color:#c6c6cc;font-size:16px">C i CE (kamion)</a><a class="hv7" href="#kategorije" style="color:#c6c6cc;font-size:16px">D (autobus)</a></div></div>
+      <div style="display:flex;flex-direction:column;gap:20px"><div style="display:flex;flex-direction:column;gap:12px"><div style="font:600 13px/1.2 'Figtree','Figtree Fallback',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#f7f7f7">Kontakt</div><div style="width:28px;height:3px;background:#d0202a;border-radius:2px"></div></div><div style="display:flex;flex-direction:column;gap:10px"><a class="hv7" href="tel:+381642640433" style="color:#c6c6cc;font-size:16px">064 264 0433</a><a class="hv7" href="mailto:flojdbms@gmail.com" style="color:#c6c6cc;font-size:16px">flojdbms@gmail.com</a><a class="hv7" href="viber://chat?number=%2B381642640433" style="color:#c6c6cc;font-size:16px">Viber</a><a class="hv7" href="https://www.google.com/maps/search/?api=1&amp;query=Auto+%C5%A1kola+BMS+Svetog+Save+8+Pan%C4%8Devo" target="_blank" rel="noopener" style="color:#c6c6cc;font-size:16px">Svetog Save 8, 26000 Pančevo</a></div></div>
+      <div style="display:flex;flex-direction:column;gap:20px"><div style="display:flex;flex-direction:column;gap:12px"><div style="font:600 13px/1.2 'Figtree','Figtree Fallback',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#f7f7f7">Radno vreme</div><div style="width:28px;height:3px;background:#d0202a;border-radius:2px"></div></div><div style="display:flex;flex-direction:column;gap:10px;font-size:16px"><span>Pon - pet: 9 - 19h</span><span>Subota: 9 - 13h</span><span>Nedelja: ne radimo</span></div></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px 0 28px;border-top:1px solid #35353a;font-size:14px;color:#9b9ba2">
+      <span>© 2026 Auto škola BMS · Pančevo</span>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var b=document.getElementById('burger'),m=document.getElementById('mmenu'),p=document.getElementById('burgerPath');
+  function setMenu(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zatvori meni':'Otvori meni');p.setAttribute('d',o?'M6 6l12 12M18 6L6 18':'M4 7h16M4 12h16M4 17h16');}
+  b.addEventListener('click',function(){setMenu(!m.classList.contains('open'));});
+  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){setMenu(false);});});
+  function car(el,dots){var d=dots.children,i0=0;el.addEventListener('scroll',function(){var c=el.children;if(c.length<2)return;var s=c[1].offsetLeft-c[0].offsetLeft;var i=el.scrollLeft+el.clientWidth>=el.scrollWidth-4?c.length-1:Math.round(el.scrollLeft/s);if(i!==i0){d[i0].classList.remove('on');d[i].classList.add('on');i0=i;}},{passive:true});}
+  car(document.getElementById('why'),document.getElementById('whyDots'));
+  car(document.getElementById('revs'),document.getElementById('revDots'));
+  var kb=document.getElementById('katBtn'),km=document.getElementById('kat-ostale');
+  function katSet(o){km.classList.toggle('open',o);kb.setAttribute('aria-expanded',o);kb.querySelector('span').textContent=o?'Prikaži manje':'Prikaži ostale kategorije (D)';km.querySelectorAll('a').forEach(function(a){a.tabIndex=o?0:-1;});}
+  var mqK=window.matchMedia('(max-width:768px)');
+  function katInit(){if(mqK.matches){katSet(km.classList.contains('open'));}else{km.querySelectorAll('a').forEach(function(a){a.tabIndex=0;});}}
+  kb.addEventListener('click',function(){katSet(!km.classList.contains('open'));});
+  mqK.addEventListener('change',katInit);katInit();
+  var ct=document.getElementById('cars'),cd=document.getElementById('carDots'),cp=document.getElementById('carPrev'),cn=document.getElementById('carNext'),ci=-1;
+  function carPos(){return mqK.matches?ct.children.length:Math.max(1,ct.children.length-2);}
+  function carStep(){var c=ct.children;return c.length<2?ct.clientWidth:c[1].offsetLeft-c[0].offsetLeft;}
+  function carDots(){var n=carPos();cd.innerHTML='';for(var k=0;k<n;k++){var d=document.createElement('span');d.className='dot dl';cd.appendChild(d);}ci=-1;carUpd();}
+  function carUpd(){var n=carPos(),i=ct.scrollLeft+ct.clientWidth>=ct.scrollWidth-4?n-1:Math.round(ct.scrollLeft/carStep());i=Math.max(0,Math.min(n-1,i));if(i===ci)return;ci=i;[].forEach.call(cd.children,function(d,k){d.classList.toggle('on',k===i);});cp.disabled=i===0;cn.disabled=i>=n-1;}
+  ct.addEventListener('scroll',carUpd,{passive:true});
+  cp.addEventListener('click',function(){ct.scrollBy({left:-carStep()});});
+  cn.addEventListener('click',function(){ct.scrollBy({left:carStep()});});
+  mqK.addEventListener('change',carDots);carDots();
+  document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){
+    var item=q.closest('.faq'),was=item.classList.contains('open');
+    document.querySelectorAll('.faq.open').forEach(function(o){o.classList.remove('open');o.querySelector('.faq-q').setAttribute('aria-expanded','false');});
+    if(!was){item.classList.add('open');q.setAttribute('aria-expanded','true');}
+  });});
+})();
+</script>
+</body>
+</html>
